@@ -1,0 +1,50 @@
+# Dependencies & build
+node_modules/
+vendor/
+dist/
+dist-ssr/
+frontend/dist/
+backend/public/build/
+backend/public/hot/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+frontend/.env
+backend/.env
+backend/auth.json
+*.pem
+*.key
+
+# Logs & caches
+*.log
+npm-debug.log*
+.phpunit.result.cache
+.phpunit.cache
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.fleet/
+.zed/
+.nova/
+
+# Local capture scratch (keep PDFs)
+docs/screenshots/role-tours/_shots/
+docs/screenshots/**/__pycache__/
+*.pyc
+
+# Laravel local
+backend/storage/*.key
+backend/storage/pail
